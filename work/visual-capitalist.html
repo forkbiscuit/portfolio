@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DQJT8TCD4V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DQJT8TCD4V');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visual Capitalist — Robert Stuart</title>
+<meta name="description" content="Rebuilding a forecast hub, an app and a daily game at Visual Capitalist, on a new design system.">
+<meta property="og:title" content="Visual Capitalist — Robert Stuart">
+<meta property="og:description" content="Rebuilding a forecast hub, an app and a daily game at Visual Capitalist, on a new design system.">
+<meta property="og:image" content="https://www.mrrobertstuart.com/assets/images/VC-GFS-1.jpg">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .case-meta-bar { display:flex;gap:40px;flex-wrap:wrap;padding:32px 40px;border-bottom:1px solid var(--rule);background:var(--bg-2); }
+  .case-meta-item { display:flex;flex-direction:column;gap:6px; }
+  .case-meta-label { font-family:'Jost',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-3); }
+  .case-meta-value { font-size:15px;color:var(--ink); }
+  .case-body-grid { display:grid;grid-template-columns:2fr 1fr;gap:80px;align-items:start; }
+  .case-body-grid > div:last-child { position:sticky;top:80px; }
+  .case-body-grid h2 { font-family:'Unbounded',sans-serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;letter-spacing:-0.02em;color:var(--ink);margin:40px 0 16px; }
+  .case-body-grid h2:first-child { margin-top:0; }
+  .case-body-grid p { font-size:16px;color:var(--ink-2);line-height:1.85;margin-bottom:16px; }
+  .stat-block { border:1px solid var(--rule);background:var(--bg-2);padding:24px;margin-bottom:12px; }
+  .stat-num { font-family:'Unbounded',sans-serif;font-size:44px;font-weight:300;color:var(--accent);letter-spacing:-0.03em;line-height:1;margin-bottom:8px; }
+  .stat-label { font-family:'Jost',sans-serif;font-size:13px;color:var(--ink-2);letter-spacing:0.06em; }
+  .img-full { width:100%;display:block;border:1px solid var(--rule);margin:24px 0;opacity:0.85;transition:opacity 0.2s; }
+  .img-full:hover { opacity:1; }
+  .img-caption { font-family:'Jost',sans-serif;font-size:12px;color:var(--ink-3);letter-spacing:0.04em;margin-top:8px;margin-bottom:24px; }
+  .featured-link { display:flex;align-items:flex-start;flex-direction:column;gap:20px;padding:24px;border:1px solid var(--rule);background:var(--bg-2);text-decoration:none;transition:background 0.2s,border-color 0.2s;margin:24px 0; }
+  .featured-link:hover { background:var(--bg-3);border-color:var(--ink-3); }
+  .featured-link-meta { font-family:'Jost',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-2);margin-bottom:8px; }
+  .featured-link-title { font-family:'Unbounded',sans-serif;font-size:16px;font-weight:300;color:var(--ink);letter-spacing:-0.02em;margin-bottom:6px; }
+  .featured-link-desc { font-size:15px;color:var(--ink-2);line-height:1.7; }
+  .featured-link.placeholder { opacity:0.45;pointer-events:none; }
+  .placeholder-label { display:inline-block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-3);border:1px solid var(--rule);padding:3px 8px;margin-top:12px; }
+  .img-full, .img-pair img, .img-phones img { height:auto; }
+  .case-body-grid h3 { font-family:'Syne',sans-serif;font-size:19px;font-weight:500;color:var(--ink);line-height:1.4;margin:40px 0 10px; }
+  .img-pair { display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0; }
+  .img-phones { display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0; }
+  .img-pair img, .img-phones img { width:100%;display:block;border:1px solid var(--rule); }
+  .status-list { border:1px solid var(--rule);background:var(--bg-2);padding:24px; }
+  .status-list div + div { margin-top:16px;padding-top:16px;border-top:1px solid var(--rule); }
+  .status-list dt { font-size:15px;color:var(--ink); }
+  .status-list dd { font-size:15px;color:var(--ink-2);line-height:1.6; }
+  .divider { height:1px;background:var(--rule);margin:48px 0; }
+  @media (max-width:768px) { .img-pair{grid-template-columns:1fr;} .img-phones{gap:8px;} .case-meta-bar{padding:24px 20px;gap:24px;} .case-body-grid{grid-template-columns:1fr;gap:40px;} .case-body-grid > div:last-child{position:static;} }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav aria-label="Main navigation">
+  <a href="../index.html" class="nav-logo">
+    <img src="../assets/images/R-Logo-inverted.png" alt="Robert Stuart">
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html#work" class="active">Work</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+    <li><span class="nav-avail"><span class="avail-dot"></span>Available</span></li>
+  </ul>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-avail"><span class="avail-dot"></span>Available</div>
+</div>
+
+<main id="main-content" class="page-wrap">
+
+  <div class="page-hero">
+    <div class="page-hero-eyebrow">Product Design · Media</div>
+    <h1>Updated and different.</h1>
+    <p class="page-hero-desc">Visual Capitalist makes charts about money, markets and where the world's heading. I joined in November 2026 on a four-week contract, and they asked me to stay on as Lead Product Designer.</p>
+  </div>
+
+  <div class="case-meta-bar">
+    <div class="case-meta-item"><span class="case-meta-label">Role</span><span class="case-meta-value">Lead Product Designer</span></div>
+    <div class="case-meta-item"><span class="case-meta-label">Timeline</span><span class="case-meta-value">Nov 2026 – Present</span></div>
+    <div class="case-meta-item"><span class="case-meta-label">Scope</span><span class="case-meta-value">Web, Mobile App, Games, Design System</span></div>
+    <div class="case-meta-item"><span class="case-meta-label">Tools</span><span class="case-meta-value">Figma, FigJam, Claude</span></div>
+  </div>
+
+  <div class="section-inner">
+    <div class="case-body-grid">
+      <div>
+
+        <div class="reveal">
+          <h2>The brief</h2>
+          <p>I started with a legacy site and a brief that boiled down to "updated and different". There wasn't much more direction than that, so a lot of this job has been working out what to make before making it.</p>
+          <p>It's also a small setup. I do all the design, and there's been one developer building it. There's no point handing over something lovely that takes months to build, so everything here got cut into versions we could actually ship.</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="reveal">
+          <h2>Global Forecast Hub</h2>
+          <p>The Hub is a searchable database of expert predictions for the year ahead. It sits alongside VC's big annual forecast report.</p>
+          <p>There was already a working preview, built outside any design system. You could use it, but it had three different years on one page, topic tags that didn't match the themes, and the methodology buried in the footer. I rebuilt it and sorted out the structure at the same time.</p>
+          <img src="../assets/images/VC-GFS-1.jpg" width="2400" height="2000" alt="Global Forecast Hub search page with tabs, a search bar, a list of themes with counts and a list of predictions" loading="lazy" class="img-full">
+          <p class="img-caption">The Hub, as a VC+ member sees it</p>
+        </div>
+
+        <div class="reveal">
+          <h3>Finding one prediction in ten thousand</h3>
+          <p>Search goes at the top, with a few keywords to try if you don't know where to start. Themes run down the left with a count next to each one, so you know how much is in there before you click. Geography and source filters sit behind one button.</p>
+        </div>
+
+        <div class="reveal">
+          <h3>Letting people have a go first</h3>
+          <p>A lot of the Hub is for paying members, but I didn't want free readers hitting a wall on the way in. They can search, read the first few results and press whatever they like. The VC+ prompt only turns up once they reach something they'd need to pay for.</p>
+          <p>Every one of those prompts says the same thing: "Unlock the full GFS Hub". One offer, one line, wherever you run into it.</p>
+          <img src="../assets/images/VC-GFS-2.jpg" width="2400" height="2042" alt="Free view of the Hub, where the third prediction fades out into a prompt to join VC+" loading="lazy" class="img-full">
+          <p class="img-caption">The free view, fading out after the first couple of results</p>
+        </div>
+
+        <div class="reveal">
+          <h3>Shipping it in slices</h3>
+          <p>I split it into an MVP, a V0.5 and a V1. The Hub is live now, and the 2027 report landed in it on 29 December.</p>
+          <p>Ask AI is designed and comes next. You ask a question and get an answer with the predictions it came from listed underneath, so you can check it for yourself.</p>
+          <img src="../assets/images/VC-GFS-3.jpg" width="2400" height="1500" alt="Ask AI panel open next to the Hub, showing an answer with two numbered sources" loading="lazy" class="img-full">
+          <p class="img-caption">Ask AI, designed for V1</p>
+          <a href="https://www.visualcapitalist.com/global-forecast-series/" target="_blank" rel="noopener" class="btn btn-ghost">See the Hub</a>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="reveal">
+          <h2>The app and creators site</h2>
+          <p>Voronoi is VC's app for charts, made by its own team and by outside creators. It's becoming the Visual Capitalist app, and the web version is moving to a creators site of its own. Both are due in mid-January.</p>
+          <p>People open the app to look at charts, and a dense chart on a phone is hard work. So the viewer got a lot of attention. Zoom in, let go, and it stays where you left it. If you'd rather have the numbers, the data and sources are in a panel underneath.</p>
+          <div class="img-phones">
+            <img src="../assets/images/VC-App-1.jpg" width="880" height="1912" alt="App home screen with Creators and Visual Capitalist feeds" loading="lazy">
+            <img src="../assets/images/VC-App-2.jpg" width="880" height="1912" alt="Chart viewer zoomed in to 250 percent" loading="lazy">
+            <img src="../assets/images/VC-App-3.jpg" width="880" height="1912" alt="Chart viewer with the data table open below the chart" loading="lazy">
+          </div>
+          <p class="img-caption">Home, zoomed in, and the data behind the chart</p>
+          <p>I also had a go at one personalised feed that mixed everything together. I still like the idea, but it was more than this release needed. It's back to two: Creators and Visual Capitalist.</p>
+          <p>On the creators site, every post is a chart with an article to go with it, and you have to be approved before you can post.</p>
+          <img src="../assets/images/VC-Creators-1.jpg" width="2400" height="1583" alt="Creators site post page with a population change chart, page contents on the left and a follow button" loading="lazy" class="img-full">
+          <p class="img-caption">A post on the creators site</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="reveal">
+          <h2>Predictions</h2>
+          <p>A daily game made from the same database as the Hub. You get a forecast, swipe to agree or disagree, then see how everyone else voted. Ten a day, in two rounds of five.</p>
+          <img src="../assets/images/VC-Predictions-1.jpg" width="2400" height="1500" alt="Predictions game on desktop with a card mid-swipe, turned green with a thumbs up" loading="lazy" class="img-full">
+          <p class="img-caption">Agreeing with a card on desktop</p>
+          <p>The first desktop version was a modal. I binned it and gave the game its own page, with the card on the left and the source and caveats always open on the right.</p>
+          <p>At the end you get a type, like The Optimist. We can't tell anyone they were right, because 2027 hasn't happened yet, so the names describe how you lean instead.</p>
+          <p>You don't need an account to play and the results aren't blurred. Signing up is for people who want to see how their views change over time. It's designed and prototyped, but it isn't out yet.</p>
+          <img src="../assets/images/VC-Predictions-2.jpg" width="2400" height="2567" alt="Predictions results page showing The Optimist type, how everyone voted and your views by topic" loading="lazy" class="img-full">
+          <p class="img-caption">Results after ten cards</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="reveal">
+          <h2>The design system underneath</h2>
+          <p>None of this would have happened as quickly without it. In the first four weeks I set up type, colour, spacing and the core components, then used them to rebuild sign-in, accounts and the header. Every colour pairing passes WCAG 2.2 AA.</p>
+          <div class="img-pair">
+            <img src="../assets/images/VC-System-1.png" width="1172" height="1000" alt="Button component sheet in light mode, with every variant, size and state" loading="lazy">
+            <img src="../assets/images/VC-System-2.png" width="1172" height="1000" alt="The same button component sheet in dark mode" loading="lazy">
+          </div>
+          <p class="img-caption">Buttons: every variant, size and state, in light and dark</p>
+          <p>I've written about design systems properly elsewhere, so I'll keep this one short. <a href="sandbox-design-system.html">The Sandbox VR one</a> has the detail.</p>
+        </div>
+
+      </div>
+
+      <div>
+        <div class="stat-block reveal">
+          <div class="stat-num">10,491</div>
+          <div class="stat-label">Predictions in the Hub, December 2026</div>
+        </div>
+        <div class="stat-block reveal">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Weeks to set up the design system</div>
+        </div>
+        <dl class="status-list reveal">
+          <div><dt>Global Forecast Hub</dt><dd>Live</dd></div>
+          <div><dt>App and creators site</dt><dd>Due mid-January 2027</dd></div>
+          <div><dt>Predictions</dt><dd>Designed and prototyped</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <a class="next-project" href="sandbox-vr.html">
+    <span class="next-project-label">Next Project</span>
+    <div class="next-project-eyebrow">Product Design · Immersive Entertainment</div>
+    <h2 class="next-project-title">Sandbox VR</h2>
+    <p class="next-project-desc">The design system, mobile check-in and the software that runs every store.</p>
+    <div class="next-project-cta">
+      View project
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </div>
+  </a>
+
+</main>
+
+<footer>
+  <span class="footer-copy">© 2026 Robert Stuart — Vancouver, BC</span>
+  <ul class="footer-links">
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+</footer>
+
+<script src="../shared.js"></script>
+</body>
+</html>
