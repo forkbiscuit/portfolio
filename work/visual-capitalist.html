@@ -13,9 +13,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Visual Capitalist — Robert Stuart</title>
-<meta name="description" content="Rebuilding a forecast hub, an app and a daily game at Visual Capitalist, on a new design system.">
+<meta name="description" content="Rebuilding a forecast hub, an app and two games at Visual Capitalist, on a new design system.">
 <meta property="og:title" content="Visual Capitalist — Robert Stuart">
-<meta property="og:description" content="Rebuilding a forecast hub, an app and a daily game at Visual Capitalist, on a new design system.">
+<meta property="og:description" content="Rebuilding a forecast hub, an app and two games at Visual Capitalist, on a new design system.">
 <meta property="og:image" content="https://www.mrrobertstuart.com/assets/images/VC-GFS-1.jpg">
 <link rel="stylesheet" href="../style.css">
 <style>
@@ -132,18 +132,19 @@
 
         <div class="reveal">
           <h3>Shipped in stages</h3>
-          <p>I split the work into an MVP, V0.5 and V1. The Hub is live, and the 2027 report was added on 29 December.</p>
+          <p>I split the work into an MVP, V1 and V2. The Hub is live, and the 2027 report was added on 29 December.</p>
           <p>Ask AI comes next. Each answer lists the predictions behind it, so readers can check the source.</p>
           <img src="../assets/images/VC-GFS-3.jpg" width="2400" height="1500" alt="Ask AI panel open next to the Hub, showing an answer with two numbered sources" loading="lazy" class="img-full">
-          <p class="img-caption">Ask AI, designed for V1</p>
+          <p class="img-caption">Ask AI, designed for V2</p>
           <a href="https://www.visualcapitalist.com/global-forecast-series/" target="_blank" rel="noopener" class="btn btn-ghost">See the Hub</a>
         </div>
 
         <div class="divider"></div>
 
         <div class="reveal">
-          <h2>The app and creators site</h2>
-          <p>Voronoi, VC's app for charts, is becoming the Visual Capitalist app. Its web version is moving to a dedicated creators site. Both are due in mid-January.</p>
+          <h2>From Voronoi to Visual Capitalist</h2>
+          <p>VC's chart app launched under its own name, Voronoi, and little about it told people who made it. A house of brands needs distinct products to support it, and VC's offering wasn't clear enough for that. One brand made more sense.</p>
+          <p>So Voronoi is becoming the Visual Capitalist app, and its web version is moving to creators.visualcapitalist.com. I redesigned both in VC's design system, so they look and work like the rest of the brand. Both are due in mid-January.</p>
           <p>Dense charts are hard to read on a phone, so I focused on the viewer. Zoom holds its position when you let go, and the data and sources sit in a panel underneath.</p>
           <div class="img-phones">
             <img src="../assets/images/VC-App-1.jpg" width="880" height="1912" alt="App home screen with Creators and Visual Capitalist feeds" loading="lazy">
@@ -151,7 +152,7 @@
             <img src="../assets/images/VC-App-3.jpg" width="880" height="1912" alt="Chart viewer with the data table open below the chart" loading="lazy">
           </div>
           <p class="img-caption">Home, zoomed in, and the data behind the chart</p>
-          <p>I explored a single personalised feed, then cut it to keep the release focused. The app has two feeds: Creators and Visual Capitalist.</p>
+          <p>VC's own charts get a dedicated feed next to the creators'. A green tick marks VC's account and a black tick marks trusted creators, so it's always clear whose work you're looking at.</p>
           <img src="../assets/images/VC-Creators-1.jpg" width="2400" height="1583" alt="Creators site post page with a population change chart, page contents on the left and a follow button" loading="lazy" class="img-full">
           <p class="img-caption">A post on the creators site: a chart with its article, from an approved creator</p>
         </div>
@@ -159,15 +160,19 @@
         <div class="divider"></div>
 
         <div class="reveal">
-          <h2>Predictions</h2>
-          <p>A daily game built on the Hub's database. Readers swipe to agree or disagree with ten forecasts, then see how everyone else voted.</p>
+          <h2>Games: a reason to come back</h2>
+          <p>Most readers come for one chart and leave. I wanted to give them a reason to return the next day, the way New York Times Games does.</p>
+          <h3>Predictions</h3>
+          <p>Ten forecasts a day from the Hub's database. Swipe to agree or disagree, then see how everyone else voted.</p>
           <img src="../assets/images/VC-Predictions-1.jpg" width="2400" height="1500" alt="Predictions game on desktop with a card mid-swipe, turned green with a thumbs up" loading="lazy" class="img-full">
           <p class="img-caption">Agreeing with a card on desktop</p>
-          <p>Desktop started as a modal. I moved it to a full page so the source and caveats could stay open beside each card.</p>
-          <p>Players finish with a type, such as The Optimist. Nobody can be proved right until 2027 plays out, so each type describes their outlook, not their accuracy.</p>
-          <p>Anyone can play without an account. Signing up lets them track how their views change over time.</p>
+          <p>The result is the reward. Players see whether they're with the crowd or against it, and get a type to share, such as The Optimist. Anyone can play, and a free account tracks how their views change over time.</p>
           <img src="../assets/images/VC-Predictions-2.jpg" width="2400" height="2567" alt="Predictions results page showing The Optimist type, how everyone voted and your views by topic" loading="lazy" class="img-full">
           <p class="img-caption">Results after ten cards</p>
+          <h3>Higher or Lower</h3>
+          <p>The second game in the series. Players guess whether the next figure is higher or lower across ten pairs, and their best run in a row is the score. It uses the data already behind VC's charts.</p>
+          <img src="../assets/images/VC-HigherLower-1.jpg" width="2400" height="1500" alt="Higher or Lower game on desktop, showing the answer after a guess" loading="lazy" class="img-full">
+          <p class="img-caption">Higher or Lower, just after a guess</p>
         </div>
 
         <div class="divider"></div>
@@ -192,12 +197,12 @@
         </div>
         <div class="stat-block reveal">
           <div class="stat-num">4</div>
-          <div class="stat-label">Weeks to set up the design system</div>
+          <div class="stat-label">Weeks to set up the design system and deploy it across the site</div>
         </div>
         <dl class="status-list reveal">
           <div><dt>Global Forecast Hub</dt><dd>Live</dd></div>
-          <div><dt>App and creators site</dt><dd>Due mid-January 2027</dd></div>
-          <div><dt>Predictions</dt><dd>Designed and prototyped</dd></div>
+          <div><dt>Visual Capitalist app and creators site</dt><dd>Due mid-January 2027</dd></div>
+          <div><dt>Predictions and Higher or Lower</dt><dd>Designed and prototyped</dd></div>
         </dl>
       </div>
     </div>
