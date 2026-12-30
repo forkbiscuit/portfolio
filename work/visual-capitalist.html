@@ -45,13 +45,21 @@
   .case-body-grid h3 { font-family:'Syne',sans-serif;font-size:19px;font-weight:500;color:var(--ink);line-height:1.4;margin:40px 0 10px; }
   .img-pair { display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0; }
   .img-phones { display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0; }
-  .img-pair img, .img-phones img { width:100%;display:block;border:1px solid var(--rule); }
+  .img-pair img { width:100%;display:block;border:1px solid var(--rule); }
+  .img-phones img { width:100%;display:block; }
+  .case-body-grid > div { min-width:0; }
+  .img-duo { display:flex;align-items:center;gap:20px;margin:24px 0; }
+  .img-duo img { display:block;min-width:0;height:auto; }
+  .img-duo img { width:0; }
+  .img-duo img:first-child { flex:1.6 1 0;border:1px solid var(--rule); }
+  .img-duo img:last-child { flex:.476 1 0; }
+  .img-phones { align-items:center; }
   .status-list { border:1px solid var(--rule);background:var(--bg-2);padding:24px; }
   .status-list div + div { margin-top:16px;padding-top:16px;border-top:1px solid var(--rule); }
   .status-list dt { font-size:15px;color:var(--ink); }
   .status-list dd { font-size:15px;color:var(--ink-2);line-height:1.6; }
   .divider { height:1px;background:var(--rule);margin:48px 0; }
-  @media (max-width:768px) { .img-pair{grid-template-columns:1fr;} .img-phones{gap:8px;} .case-meta-bar{padding:24px 20px;gap:24px;} .case-body-grid{grid-template-columns:1fr;gap:40px;} .case-body-grid > div:last-child{position:static;} }
+  @media (max-width:768px) { .img-pair{grid-template-columns:1fr;} .img-phones{gap:8px;} .img-duo{flex-direction:column;} .img-duo img:first-child{flex:none;width:100%;} .img-duo img:last-child{flex:none;width:58%;} .case-meta-bar{padding:24px 20px;gap:24px;} .case-body-grid{grid-template-columns:1fr;gap:40px;} .case-body-grid > div:last-child{position:static;} }
 </style>
 </head>
 <body>
@@ -87,8 +95,8 @@
 
   <div class="page-hero">
     <div class="page-hero-eyebrow">Product Design · Media</div>
-    <h1>Updated and different.</h1>
-    <p class="page-hero-desc">Visual Capitalist makes charts about money, markets and where the world's heading. I joined in November 2026 on a four-week contract, and they asked me to stay on as Lead Product Designer.</p>
+    <h1>Redesigning Visual Capitalist.</h1>
+    <p class="page-hero-desc">Visual Capitalist makes charts about money, markets and where the world's heading. I joined in November 2026 on a four-week contract and stayed on as Lead Product Designer.</p>
   </div>
 
   <div class="case-meta-bar">
@@ -104,87 +112,109 @@
 
         <div class="reveal">
           <h2>The brief</h2>
-          <p>I inherited a legacy site and a brief that came down to "updated and different". Much of the work has been turning that into something specific enough to build.</p>
-          <p>It's a small team. I lead all the design, and Rob and Sole build it. Time is tight, so I scope every project into versions we can ship.</p>
+          <p>I inherited a legacy site and a brief that came down to "updated and different". Much of the work was turning that into something specific enough to build.</p>
+          <p>It was a small team. I led all the design, and Rob and Sole built it. Time was tight, so I scoped every project into versions we could ship.</p>
         </div>
 
         <div class="divider"></div>
 
         <div class="reveal">
           <h2>Global Forecast Hub</h2>
-          <p>A searchable database of expert predictions for the year ahead, alongside VC's annual forecast report.</p>
-          <p>The existing preview worked, but it showed three different years on one page, its topic tags didn't match its themes, and the methodology was buried in the footer. I restructured it and rebuilt it in the new design system.</p>
-          <img src="../assets/images/VC-GFS-1.jpg" width="2400" height="2000" alt="Global Forecast Hub search page with tabs, a search bar, a list of themes with counts and a list of predictions" loading="lazy" class="img-full">
+          <p>The Global Forecast Series is VC's biggest report of the year, and a huge source of traffic, revenue and VC+ subscriptions. The Hub lets readers search the predictions behind it.</p>
+          <p>The previous version was very messy. It mixed three different years on one page, its topic tags didn't match its themes, and the methodology was buried in the footer. Readers also couldn't tell what was free, what came with VC+ and what was sold separately, or whether past reports were available at all.</p>
+          <p>I restructured it around the 2027 edition and rebuilt it in the new design system. Search led the page, and each theme showed a count, so readers knew what was there before they clicked.</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-GFS-1.jpg" width="2000" height="1250" alt="Global Forecast Hub on desktop, with tabs, search, themes and a list of predictions" loading="lazy">
+            <img src="../assets/images/VC-GFS-1-mobile.webp" width="640" height="1322" alt="The same Hub on a phone" loading="lazy">
+          </div>
           <p class="img-caption">The Hub, as a VC+ member sees it</p>
         </div>
 
         <div class="reveal">
-          <h3>Search first</h3>
-          <p>Search leads the page, with suggested keywords for anyone unsure where to start. Themes show a count, so readers know what's there before they click.</p>
-        </div>
-
-        <div class="reveal">
-          <h3>A paywall that waits</h3>
-          <p>Much of the Hub is for paying members. Free readers can still search and read the first few results, and the VC+ prompt only appears when they reach something paid. Every prompt makes the same offer: "Unlock the full GFS Hub".</p>
-          <img src="../assets/images/VC-GFS-2.jpg" width="2400" height="2042" alt="Free view of the Hub, where the third prediction fades out into a prompt to join VC+" loading="lazy" class="img-full">
-          <p class="img-caption">The free view, fading out after the first couple of results</p>
-        </div>
-
-        <div class="reveal">
-          <h3>Shipped in stages</h3>
+          <p>I also made the split between free and VC+ clear. Free readers could search and read the first few results, and the VC+ prompt only appeared when they reached something paid. Every prompt made the same offer: "Unlock the full GFS Hub".</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-GFS-2.jpg" width="2000" height="1250" alt="Free view of the Hub on desktop, where the third prediction fades into a prompt to join VC+" loading="lazy">
+            <img src="../assets/images/VC-GFS-2-mobile.webp" width="640" height="1322" alt="Free view on a phone, with the VC+ offer above search" loading="lazy">
+          </div>
+          <p class="img-caption">The free view</p>
           <p>I split the work into an MVP, V1 and V2. The Hub is live, and the 2027 report was added on 29 December.</p>
-          <p>Ask AI comes next. Each answer lists the predictions behind it, so readers can check the source.</p>
-          <img src="../assets/images/VC-GFS-3.jpg" width="2400" height="1500" alt="Ask AI panel open next to the Hub, showing an answer with two numbered sources" loading="lazy" class="img-full">
-          <p class="img-caption">Ask AI, designed for V2</p>
           <a href="https://www.visualcapitalist.com/global-forecast-series/" target="_blank" rel="noopener" class="btn btn-ghost">See the Hub</a>
+        </div>
+
+        <div class="reveal">
+          <h3>Adding Ask AI</h3>
+          <p>For V2, I designed a way to question the whole database in plain English. Each answer lists the predictions behind it, so readers can check the source.</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-GFS-3.jpg" width="2000" height="1250" alt="Ask AI panel open beside the Hub, showing an answer with two numbered sources" loading="lazy">
+            <img src="../assets/images/VC-GFS-3-mobile.webp" width="640" height="1322" alt="Ask AI on a phone" loading="lazy">
+          </div>
+          <p class="img-caption">Ask AI, designed for V2</p>
         </div>
 
         <div class="divider"></div>
 
         <div class="reveal">
           <h2>From Voronoi to Visual Capitalist</h2>
-          <p>VC's chart app launched under its own name, Voronoi, and little about it told people who made it. A house of brands needs distinct products to support it, and VC's offering wasn't clear enough for that. One brand made more sense.</p>
-          <p>So Voronoi is becoming the Visual Capitalist app, and its web version is moving to creators.visualcapitalist.com. I redesigned both in VC's design system, so they look and work like the rest of the brand. Both are due in mid-January.</p>
-          <p>Dense charts are hard to read on a phone, so I focused on the viewer. Zoom holds its position when you let go, and the data and sources sit in a panel underneath.</p>
+          <p>VC's chart app was called Voronoi. It had its own name and its own look, so it wasn't obvious that Visual Capitalist was behind it. VC didn't have enough separate products to need separate brands, so we brought it under the main one.</p>
+          <p>I redesigned the app and its website in VC's design system. The app took the Visual Capitalist name, and the website became Visual Capitalist Creators. Both launch in mid-January.</p>
+          <p>Dense charts were hard to read on a phone, so I focused on the viewer. Zoom holds its position when you let go, and the data and sources sit in a panel underneath.</p>
           <div class="img-phones">
-            <img src="../assets/images/VC-App-1.jpg" width="880" height="1912" alt="App home screen with Creators and Visual Capitalist feeds" loading="lazy">
-            <img src="../assets/images/VC-App-2.jpg" width="880" height="1912" alt="Chart viewer zoomed in to 250 percent" loading="lazy">
-            <img src="../assets/images/VC-App-3.jpg" width="880" height="1912" alt="Chart viewer with the data table open below the chart" loading="lazy">
+            <img src="../assets/images/VC-App-1.webp" width="640" height="1322" alt="App home screen with Creators and Visual Capitalist feeds" loading="lazy">
+            <img src="../assets/images/VC-App-2.webp" width="640" height="1322" alt="Chart viewer zoomed in to 250 percent" loading="lazy">
+            <img src="../assets/images/VC-App-3.webp" width="640" height="1322" alt="Chart viewer with the data table open below the chart" loading="lazy">
           </div>
           <p class="img-caption">Home, zoomed in, and the data behind the chart</p>
-          <p>VC's own charts get a dedicated feed next to the creators'. A green tick marks VC's account and a black tick marks trusted creators, so it's always clear whose work you're looking at.</p>
-          <img src="../assets/images/VC-Creators-1.jpg" width="2400" height="1583" alt="Creators site post page with a population change chart, page contents on the left and a follow button" loading="lazy" class="img-full">
+          <p>I gave VC's own charts a dedicated feed next to the creators'. A green tick marked VC's account and a black tick marked trusted creators, so it was always clear whose work you were looking at.</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-Creators-1.jpg" width="2000" height="1250" alt="Creators site post page on desktop, with a population change chart and page contents" loading="lazy">
+            <img src="../assets/images/VC-Creators-1-mobile.webp" width="640" height="1322" alt="The same post on a phone" loading="lazy">
+          </div>
           <p class="img-caption">A post on the creators site: a chart with its article, from an approved creator</p>
         </div>
 
         <div class="divider"></div>
 
         <div class="reveal">
-          <h2>Games: a reason to come back</h2>
-          <p>Most readers come for one chart and leave. I wanted to give them a reason to return the next day, the way New York Times Games does.</p>
+          <h2>Games</h2>
+          <p>Most readers came for one chart and left. I wanted to give them a reason to come back the next day, the way New York Times Games does.</p>
           <h3>Predictions</h3>
-          <p>Ten forecasts a day from the Hub's database. Swipe to agree or disagree, then see how everyone else voted.</p>
-          <img src="../assets/images/VC-Predictions-1.jpg" width="2400" height="1500" alt="Predictions game on desktop with a card mid-swipe, turned green with a thumbs up" loading="lazy" class="img-full">
-          <p class="img-caption">Agreeing with a card on desktop</p>
-          <p>The result is the reward. Players see whether they're with the crowd or against it, and get a type to share, such as The Optimist. Anyone can play, and a free account tracks how their views change over time.</p>
-          <img src="../assets/images/VC-Predictions-2.jpg" width="2400" height="2567" alt="Predictions results page showing The Optimist type, how everyone voted and your views by topic" loading="lazy" class="img-full">
-          <p class="img-caption">Results after ten cards</p>
+          <p>I designed a daily round of ten forecasts from the Hub's database. Swipe to agree or disagree, then see how everyone else voted.</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-Predictions-1.jpg" width="2000" height="1250" alt="Predictions on desktop with a card mid-swipe, turned green with a thumbs up" loading="lazy">
+            <img src="../assets/images/VC-Predictions-1-mobile.webp" width="640" height="1322" alt="The same card mid-swipe on a phone" loading="lazy">
+          </div>
+          <p class="img-caption">Agreeing with a card</p>
+          <p>Players see whether they're with the crowd or against it, and get a type to share, such as The Optimist. Anyone can play, and a free account tracks how their views change over time.</p>
+          <p>It was designed to be useful to VC too. Each answer shows how readers feel about a topic, and those results can feed into VC's own data.</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-Predictions-2.jpg" width="2000" height="1250" alt="Predictions results on desktop, showing The Optimist type and how everyone voted" loading="lazy">
+            <img src="../assets/images/VC-Predictions-2-mobile.webp" width="640" height="1322" alt="Your views on a phone, comparing the player with other readers by topic" loading="lazy">
+          </div>
+          <p class="img-caption">Results after ten cards, and a player’s views over time</p>
+        </div>
+
+        <div class="reveal">
           <h3>Higher or Lower</h3>
-          <p>The second game in the series. Players guess whether the next figure is higher or lower across ten pairs, and their best run in a row is the score. It uses the data already behind VC's charts.</p>
-          <img src="../assets/images/VC-HigherLower-1.jpg" width="2400" height="1500" alt="Higher or Lower game on desktop, showing the answer after a guess" loading="lazy" class="img-full">
-          <p class="img-caption">Higher or Lower, just after a guess</p>
+          <p>For the second game, players guess whether the next figure is higher or lower across ten pairs. Their best run in a row is the score. It uses the data already behind VC's charts.</p>
+          <div class="img-duo">
+            <img src="../assets/images/VC-HigherLower-1.jpg" width="2000" height="1250" alt="Higher or Lower on desktop, showing the answer after a guess" loading="lazy">
+            <img src="../assets/images/VC-HigherLower-1-mobile.webp" width="640" height="1322" alt="The same pair on a phone" loading="lazy">
+          </div>
+          <p class="img-caption">Just after a guess</p>
         </div>
 
         <div class="divider"></div>
 
         <div class="reveal">
           <h2>Design system</h2>
-          <p>In the first four weeks I set up type, colour, spacing and core components to WCAG 2.2 AA, then used them to rebuild sign-in, accounts and the header. Everything above is built from the same parts.</p>
+          <p>In the first four weeks I set up type, colour, spacing and core components to WCAG 2.2 AA, then used them to rebuild sign-in, accounts and the header. Everything above was built from the same parts.</p>
           <div class="img-pair">
-            <img src="../assets/images/VC-System-1.png" width="1172" height="1000" alt="Button component sheet in light mode, with every variant, size and state" loading="lazy">
-            <img src="../assets/images/VC-System-2.png" width="1172" height="1000" alt="The same button component sheet in dark mode" loading="lazy">
+            <img src="../assets/images/VC-System-1.png" width="1200" height="1000" alt="Buttons in every variant and state" loading="lazy">
+            <img src="../assets/images/VC-System-2.png" width="1200" height="1000" alt="Text inputs in dark mode, including focus, error and disabled states" loading="lazy">
+            <img src="../assets/images/VC-System-3.png" width="1200" height="1000" alt="Sign-in modal with email, Google, Apple and LinkedIn" loading="lazy">
+            <img src="../assets/images/VC-System-4.png" width="1200" height="1000" alt="Notification tray with replies and active discussions" loading="lazy">
           </div>
-          <p class="img-caption">Buttons: every variant, size and state, in light and dark</p>
+          <p class="img-caption">Buttons, text inputs in dark mode, sign-in and the notification tray</p>
           <p>For a design system in more depth, see <a href="sandbox-design-system.html">Sandbox VR</a>.</p>
         </div>
 
