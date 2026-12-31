@@ -82,10 +82,11 @@ dialog button{position:fixed;right:18px;top:18px;font:500 18px Figtree,sans-seri
 .nx{padding-top:clamp(48px,5vw,72px)}.nx-t{font-size:clamp(32px,3.4vw,48px);text-decoration-thickness:2px}}
 .nm{display:inline-block;white-space:nowrap}
 /* about and contact */
-.dark .hero{padding-bottom:clamp(56px,8vw,110px)}.dark .sc{padding-top:clamp(56px,7vw,96px)}.dark .btns{display:flex;flex-wrap:wrap;gap:10px 28px;margin:32px 0 0}.dark .btns a,.tx .more{font-weight:600}
+.dark .btns{display:flex;flex-wrap:wrap;gap:10px 28px;margin:32px 0 0}.dark .btns a,.tx .more{font-weight:600}
 .dark nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .xp{margin:0}.xp div{display:grid;grid-template-columns:8em 1fr 1fr;gap:4px 24px;padding:13px 0;border-top:1px solid #cfd4d8}.xp dt{color:#5a6066}.xp dd{margin:0}.xp dd:first-of-type{font-weight:600}
-.close{display:block;margin-top:clamp(80px,10vw,140px);background:var(--bg);color:var(--ink);padding:clamp(56px,7vw,96px) var(--pad)}.close a{font:600 clamp(32px,3.4vw,48px)/1.1 var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.025em}
+.close{display:block;margin-top:clamp(80px,10vw,140px);background:var(--bg);color:var(--ink);padding:clamp(56px,7vw,96px) var(--pad)}.close h2{font-size:clamp(30px,3.4vw,48px);line-height:1.08;max-width:14em;color:#e9fe05}.close p{max-width:31em;margin:18px 0 0}.close .btns{max-width:none;margin-top:28px}
 .full{min-height:calc(100svh - 84px);background:var(--bg)}
 @media(max-width:900px){.full{min-height:calc(100svh - 122px)}.xp div{grid-template-columns:1fr;gap:0}.dark .hero h1{font-size:clamp(42px,12vw,56px)}}
-.dark .hero h1,.close a{color:#e9fe05}
+.dark .hero h1{color:#e9fe05}
+.xp a{text-decoration-thickness:1px}.xp a:hover{text-decoration-thickness:2px}
