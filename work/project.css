@@ -1,5 +1,5 @@
 /* Project pages. Each page sets --bg, --ink and --deep on <body>; the rest is shared. */
-@view-transition{navigation:auto}
+@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){mix-blend-mode:normal}::view-transition-old(root){animation:none}::view-transition-new(root){animation-duration:.3s}
 ::view-transition-group(hero){animation-duration:.5s;animation-timing-function:cubic-bezier(.22,.8,.2,1)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
