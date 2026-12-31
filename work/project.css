@@ -90,3 +90,4 @@ dialog button{position:fixed;right:18px;top:18px;font:500 18px Figtree,sans-seri
 @media(max-width:900px){.full{min-height:calc(100svh - 122px)}.xp div{grid-template-columns:1fr;gap:0}.dark .hero h1{font-size:clamp(42px,12vw,56px)}}
 .dark .hero h1{color:#e9fe05}
 .xp a{text-decoration-thickness:1px}.xp a:hover{text-decoration-thickness:2px}
+.nx-t .nm{text-decoration:inherit}
