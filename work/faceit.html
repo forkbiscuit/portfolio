@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQJT8TCD4V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -13,223 +13,45 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FACEIT — Robert Stuart</title>
-<link rel="stylesheet" href="../style.css">
-<style>
-  .case-meta-bar { display:flex;gap:40px;flex-wrap:wrap;padding:32px 40px;border-bottom:1px solid var(--rule);background:var(--bg-2); }
-  .case-meta-item { display:flex;flex-direction:column;gap:6px; }
-  .case-meta-label { font-family:'Jost',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-3); }
-  .case-meta-value { font-size:15px;color:var(--ink); }
-  .case-body-grid { display:grid;grid-template-columns:2fr 1fr;gap:80px;align-items:start; }
-  .case-body-grid > div:last-child { position:sticky;top:80px; }
-  .case-body-grid h2 { font-family:'Unbounded',sans-serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;letter-spacing:-0.02em;color:var(--ink);margin:40px 0 16px; }
-  .case-body-grid h2:first-child { margin-top:0; }
-  .case-body-grid p { font-size:16px;color:var(--ink-2);line-height:1.85;margin-bottom:16px; }
-  .case-body-grid ul { list-style:none;margin-bottom:20px; }
-  .case-body-grid ul li { font-size:16px;color:var(--ink-2);line-height:1.75;padding:8px 0;border-bottom:1px solid var(--rule);display:flex;gap:12px; }
-  .case-body-grid ul li::before { content:'—';color:var(--accent-2);flex-shrink:0; }
-  .stat-block { border:1px solid var(--rule);background:var(--bg-2);padding:24px;margin-bottom:12px; }
-  .stat-num { font-family:'Unbounded',sans-serif;font-size:44px;font-weight:300;color:var(--accent);letter-spacing:-0.03em;line-height:1;margin-bottom:8px; }
-  .stat-label { font-family:'Jost',sans-serif;font-size:13px;color:var(--ink-2);letter-spacing:0.06em; }
-  .img-grid { display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:24px 0; }
-  .img-grid img { width:100%;display:block;border:1px solid var(--rule);opacity:0.85;transition:opacity 0.2s; }
-  .img-grid img:hover { opacity:1; }
-  .img-full { width:100%;display:block;border:1px solid var(--rule);margin:24px 0;opacity:0.85;transition:opacity 0.2s; }
-  .img-full:hover { opacity:1; }
-  .img-caption { font-family:'Jost',sans-serif;font-size:12px;color:var(--ink-3);letter-spacing:0.04em;margin-top:-16px;margin-bottom:24px; }
-  .case-nav { display:flex;justify-content:space-between;align-items:center;padding:32px 40px; }
-  .case-nav a { font-family:'Jost',sans-serif;font-size:12px;color:var(--ink-3);letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;transition:color 0.2s; }
-  .case-nav a:hover { color:var(--accent); }
-  .secret-block { border:1px solid var(--rule);background:var(--bg-2);padding:32px;text-align:center;margin:24px 0; }
-  .featured-link { display:flex;align-items:center;justify-content:space-between;padding:24px;border:1px solid var(--rule);background:var(--bg-2);text-decoration:none;transition:background 0.2s,border-color 0.2s;margin:24px 0; }
-  .featured-link:hover { background:var(--bg-3);border-color:var(--ink-3); }
-  .featured-link-meta { font-family:'Jost',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-2);margin-bottom:8px; }
-  .featured-link-title { font-family:'Unbounded',sans-serif;font-size:16px;font-weight:300;color:var(--ink);letter-spacing:-0.02em;margin-bottom:6px; }
-  .featured-link-desc { font-size:17px;color:var(--ink-2);line-height:1.7; }
-  .featured-link-arrow { width:36px;height:36px;border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.2s; }
-  .featured-link:hover .featured-link-arrow { background:var(--accent);border-color:var(--accent); }
-  .featured-link-arrow svg { width:14px;height:14px;stroke:var(--ink-3);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke 0.2s; }
-  .featured-link:hover .featured-link-arrow svg { stroke:var(--bg); }
-  .lb-img { cursor:zoom-in; }
-  .lb-overlay { display:none;position:fixed;inset:0;z-index:1000;background:rgba(13,13,11,.92);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:40px; }
-  .lb-overlay.open { display:flex; }
-  .lb-img-wrap { position:relative;max-width:90vw;max-height:88vh;display:flex;align-items:center;justify-content:center; }
-  .lb-overlay img { max-width:100%;max-height:88vh;object-fit:contain;border:1px solid var(--rule);display:block; }
-  .lb-close { position:fixed;top:20px;right:24px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--bg-2);border:1px solid var(--rule);cursor:pointer;transition:border-color .2s,background .2s;z-index:1001; }
-  .lb-close:hover { border-color:var(--ink-2);background:var(--bg-3); }
-  .lb-close svg { width:14px;height:14px;stroke:var(--ink-2);fill:none;stroke-width:1.5;stroke-linecap:round; }
-  @media (max-width:768px) { .case-meta-bar{padding:24px 20px;gap:24px;} .case-body-grid{grid-template-columns:1fr;gap:40px;} .case-body-grid > div:last-child{position:static;} .img-grid{grid-template-columns:1fr;} .case-nav{padding:24px 20px;} .lb-overlay{padding:20px;} }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600&family=Fraunces:opsz,wght,SOFT@144,600,100&display=swap">
+<link rel="stylesheet" href="project.css">
 </head>
-<body>
-
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-
-<nav aria-label="Main navigation">
-  <a href="../index.html" class="nav-logo">
-    <img src="../assets/images/R-Logo-inverted.png" alt="Robert Stuart">
-  </a>
-  <ul class="nav-links">
-    <li><a href="../index.html#work" class="active">Work</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-    <li><span class="nav-avail"><span class="avail-dot"></span>Available</span></li>
-  </ul>
-  <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <ul>
-    <li><a href="../index.html#work">Work</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-  </ul>
-  <div class="mobile-menu-avail"><span class="avail-dot"></span>Available</div>
-</div>
-
-<main id="main-content" class="page-wrap">
-
-  <div class="page-hero">
-    <div class="page-hero-eyebrow">Product Design · Gaming</div>
-    <h1>FACEIT — Community & competitive UX</h1>
-    <p class="page-hero-desc">Designing the social side of competitive gaming — community, competition, and scale for a platform with 34 million players worldwide.</p>
-  </div>
-
-  <div class="case-meta-bar">
-    <div class="case-meta-item"><span class="case-meta-label">Role</span><span class="case-meta-value">Product Designer</span></div>
-    <div class="case-meta-item"><span class="case-meta-label">Timeline</span><span class="case-meta-value">2021 – 2022</span></div>
-    <div class="case-meta-item"><span class="case-meta-label">Scope</span><span class="case-meta-value">Community features, Design system, Growth</span></div>
-    <div class="case-meta-item"><span class="case-meta-label">Tools</span><span class="case-meta-value">Figma, FUSE Design System</span></div>
-  </div>
-
-  <div class="section-inner">
-    <div class="case-body-grid">
-      <div>
-
-        <div class="reveal">
-          <h2>Community Clash</h2>
-          <p>FACEIT wanted to create the biggest clan vs clan battle on the platform in support of Gamers Without Borders. Clans of all sizes — from esports teams and professional players to local groups of friends — entered a platform-wide competition with a 1.5M FACEIT Point prize pool.</p>
-          <p>Together with a PM, I created a new system with two separate leaderboards so players could track both individual progress and their clan's standing. I also introduced match-gated lobbies requiring a minimum number of on-platform matches to counter smurfing — directly responding to user feedback.</p>
-
-          <div class="img-grid">
-            <img src="../assets/images/faceit-clan-leaderboard.png" alt="Clan leaderboard">
-            <img src="../assets/images/faceit-clan-example.png" alt="Clan page">
-          </div>
-          <div class="img-grid">
-            <img src="../assets/images/faceit-clan-updated-modal.png" alt="Updated modal">
-            <img src="../assets/images/faceit-solo-leaderboard.png" alt="Solo leaderboard">
-          </div>
-        </div>
-
-        <div class="reveal">
-          <h2>24-hour hackathon</h2>
-          <p>Organised by engineering managers within FACEIT, we ran a 24-hour hackathon. Alongside a PM and two developers, I created a fully functional prototype of a platform-wide domination game — players earned points through matches and spent them to deploy and battle communities for control of a map.</p>
-
-          <div class="img-grid">
-            <img src="../assets/images/Hackathon-3.png" alt="Hackathon" class="lb-img">
-            <img src="../assets/images/Hackathon4.gif" alt="Hackathon" class="lb-img">
-          </div>
-          <div class="img-grid">
-            <img src="../assets/images/Hackathon1.png" alt="Hackathon" class="lb-img">
-            <img src="../assets/images/Hackathon3.gif" alt="Hackathon" class="lb-img">
-          </div>
-        </div>
-
-        <div class="reveal">
-          <h2>FACEIT Communities</h2>
-          <p>A four-month research-led redesign of how FACEIT's 800k+ monthly active players experienced community. Spanning user interviews, story mapping, IA, wireframing, and hi-fi across Dashboard, Feed, Chat, Live, Calendar, and Forums — the three-panel layout from this project shipped as the FUSE Panel component, live in production today.</p>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:24px 0;">
-            <img src="../assets/images/Live-01.png" alt="FACEIT Live" style="width:100%;display:block;border:1px solid var(--rule);opacity:0.85;transition:opacity 0.2s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.85">
-            <img src="../assets/images/Forum-03.png" alt="FACEIT Forums" style="width:100%;display:block;border:1px solid var(--rule);opacity:0.85;transition:opacity 0.2s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.85">
-          </div>
-
-          <div class="featured-link" style="flex-direction:column;align-items:flex-start;gap:20px;">
-            <div>
-              <div class="featured-link-meta">Deep dive · UX Research</div>
-              <div class="featured-link-title">FACEIT Community Experiences</div>
-              <div class="featured-link-desc">4x target · 800k Monthly Active Users</div>
-            </div>
-            <a href="faceit-community.html" class="btn btn-primary">View Case Study</a>
-          </div>
-        </div>
-
-        <div class="reveal">
-          <h2>Other contributions</h2>
-          <ul>
-            <li>Lead contributor & regular maintenance to the FUSE design system with some components exceeding 60,000+ instances</li>
-            <li>Redesigned the Play experience, moving towards a lobby-first, play-focused user journey</li>
-            <li>Worked with advertising teams to update site, enabling video ads platform-wide, resulting in significant increases in per-user monetary value & overall revenue</li>
-            <li>Conducted extensive user testing focused on checkout improvements, significantly increasing conversion rate</li>
-            <li>Redesigned the FACEIT Premium upgrade page to increase conversion</li>
-          </ul>
-        </div>
-
-      </div>
-
-      <div>
-        <div class="stat-block reveal">
-          <div class="stat-num">47%</div>
-          <div class="stat-label">Increase in weekly clan players</div>
-        </div>
-        <div class="stat-block reveal">
-          <div class="stat-num">60%</div>
-          <div class="stat-label">Increase in weekly clan matches played</div>
-        </div>
-        <div class="stat-block reveal">
-          <div class="stat-num">1st Place</div>
-          <div class="stat-label">2022 FACEIT Hackathon — Best Product + Best Presentation</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <a class="next-project" href="faceit-community.html">
-    <span class="next-project-label">Next Project</span>
-    <div class="next-project-eyebrow">Product Design · UX Research · Gaming</div>
-    <h2 class="next-project-title">FACEIT Community Experiences</h2>
-    <p class="next-project-desc">Community has always been at the heart of an enjoyable gaming experience. A four-month deep dive into reimagining how 800k+ monthly players experienced community on one of the world's largest esports platforms.</p>
-    <div class="next-project-cta">
-      View project
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </div>
-  </a>
-
+<body class="p-faceit" style="--bg:#123f35;--ink:#d5f0e2;--deep:#123f35;--pn:#1f6354;--nbg:#123f35;--nink:#d5f0e2">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<main id="main-content">
+<header class="hero">
+<div class="hd"><a class="lg" href="../index.html" aria-label="Robert Stuart, home"><svg viewBox="0 0 1000 1041" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M35 1040C16 1037 6 1025 2 1002C-0 987 1 964 6 922C8 905 9 890 10 877C10 872 10 867 10 864C10 862 11 854 11 846C11 839 12 827 12 821C12 815 13 803 13 795C13 786 14 769 14 757C18 657 20 411 18 382C17 366 15 351 11 334C8 322 8 320 5 309C1 297 1 296 1 286C1 267 6 247 18 223C32 195 48 176 67 166C76 162 81 157 90 143C99 131 100 128 104 119C111 104 111 105 126 92C143 78 160 67 180 56C209 39 243 25 274 16C278 15 282 14 283 14C286 12 300 9 310 7C335 2 358 0 384 0C442 0 493 14 537 41C543 45 557 53 563 56C598 75 618 90 628 105C630 108 641 128 641 129C641 129 642 131 643 133C652 152 661 184 664 204C672 259 664 309 637 362C611 416 573 462 504 522C498 527 491 533 489 536C461 560 454 587 468 608C478 621 498 632 525 638C536 640 545 642 558 644C561 645 566 645 567 646C569 646 575 647 582 648C591 649 597 650 610 652C613 653 629 656 632 657C634 657 637 658 640 659C652 662 670 668 678 671C690 675 692 676 695 678C697 678 698 679 698 679C700 679 717 688 720 690C732 700 743 714 744 724C745 731 732 754 720 764C713 770 708 772 697 774C674 778 654 780 619 780C588 780 567 779 548 775C537 773 534 773 526 771C522 771 517 770 516 769C504 767 499 766 490 765C482 763 478 762 469 759C458 756 443 750 438 748C406 734 387 721 369 702C357 690 347 676 341 663C340 661 339 659 338 658C333 647 329 633 327 618C323 595 326 570 336 552C342 540 366 509 398 471C419 446 432 430 444 413C446 411 452 404 456 398C461 392 466 386 467 384C497 345 513 320 523 298C524 295 525 292 526 291C531 280 536 263 538 248C540 238 540 220 538 211C530 172 500 145 448 131C447 131 445 130 444 130C439 128 436 128 428 126C423 125 418 124 416 124C396 121 394 121 372 121C349 121 343 121 324 125C318 126 307 129 305 130C270 140 248 151 218 171C201 182 184 195 166 211C155 221 150 227 146 240C139 262 138 272 137 354C137 375 136 409 136 430C135 502 135 556 134 644C133 731 134 748 135 917C135 944 135 951 133 964C128 1000 110 1021 72 1035C59 1039 43 1041 35 1040ZM312 348C309 347 302 346 300 345C267 333 256 309 263 263C266 244 279 230 300 222C343 205 392 228 399 269C400 278 399 292 397 299C391 317 369 335 345 343C339 345 337 345 332 347C327 348 317 348 312 348ZM925 295C925 295 922 294 919 294C898 293 881 286 868 274C850 255 847 225 860 198C873 172 900 164 955 172C987 177 1006 208 998 246C993 270 974 288 946 293C940 294 926 295 925 295Z"/></svg><span><b>Robert Stuart</b>Product designer<i style="font-style:normal">, Vancouver</i></span></a><nav aria-label="Main"><a href="../index.html">Work</a><a href="../about.html">About</a></nav></div>
+<h1>FACEIT — Community &amp; competitive UX</h1>
+<p class="ds">Designing the social side of competitive gaming — community, competition, and scale for a platform with 34 million players worldwide.</p>
+</header>
+<div class="hi"><img src="../assets/images/project/faceit.jpg" width="2000" height="1125" alt="" fetchpriority="high"></div>
+<dl class="fx"><div><dt>Role</dt><dd>Product Designer</dd></div><div><dt>Timeline</dt><dd>2021 – 2022</dd></div><div><dt>Scope</dt><dd>Community features, Design system, Growth</dd></div><div><dt>Tools</dt><dd>Figma, FUSE Design System</dd></div><div><dt>Field</dt><dd>Product Design, Gaming</dd></div></dl>
+<div class="st"><div><b>47%</b><span>Increase in weekly clan players</span></div><div><b>60%</b><span>Increase in weekly clan matches played</span></div><div><b>1st Place</b><span>2022 FACEIT Hackathon — Best Product + Best Presentation</span></div></div>
+<section class="sc">
+<div class="hl"><h2>Community Clash</h2></div>
+<div class="tx"><p>FACEIT wanted to create the biggest clan vs clan battle on the platform in support of Gamers Without Borders. Clans of all sizes — from esports teams and professional players to local groups of friends — entered a platform-wide competition with a 1.5M FACEIT Point prize pool.</p><p>Together with a PM, I created a new system with two separate leaderboards so players could track both individual progress and their clan's standing. I also introduced match-gated lobbies requiring a minimum number of on-platform matches to counter smurfing — directly responding to user feedback.</p></div>
+<figure><div class="gr" style="--n:2"><button type="button" class="zm" aria-label="Enlarge: Clan leaderboard"><img src="../assets/images/faceit-clan-leaderboard.png" width="2500" height="1580" alt="Clan leaderboard" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Clan page"><img src="../assets/images/faceit-clan-example.png" width="2500" height="1580" alt="Clan page" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Updated modal"><img src="../assets/images/faceit-clan-updated-modal.png" width="2500" height="1580" alt="Updated modal" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Solo leaderboard"><img src="../assets/images/faceit-solo-leaderboard.png" width="2500" height="1580" alt="Solo leaderboard" loading="lazy" decoding="async"></button></div></figure>
+</section>
+<section class="sc">
+<div class="hl"><h2>24-hour hackathon</h2></div>
+<div class="tx"><p>Organised by engineering managers within FACEIT, we ran a 24-hour hackathon. Alongside a PM and two developers, I created a fully functional prototype of a platform-wide domination game — players earned points through matches and spent them to deploy and battle communities for control of a map.</p></div>
+<figure><div class="gr" style="--n:2"><button type="button" class="zm" aria-label="Enlarge: Hackathon"><img src="../assets/images/Hackathon-3.png" width="2500" height="1429" alt="Hackathon" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Hackathon"><img src="../assets/images/Hackathon4.gif" width="960" height="502" alt="Hackathon" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Hackathon"><img src="../assets/images/Hackathon1.png" width="1600" height="914" alt="Hackathon" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Hackathon"><img src="../assets/images/Hackathon3.gif" width="900" height="496" alt="Hackathon" loading="lazy" decoding="async"></button></div></figure>
+</section>
+<section class="sc">
+<div class="hl"><h2>FACEIT Communities</h2></div>
+<div class="tx"><p>A four-month research-led redesign of how FACEIT's 800k+ monthly active players experienced community. Spanning user interviews, story mapping, IA, wireframing, and hi-fi across Dashboard, Feed, Chat, Live, Calendar, and Forums — the three-panel layout from this project shipped as the FUSE Panel component, live in production today.</p></div>
+<figure><div class="pn phs"><button type="button" class="zm" aria-label="Enlarge: FACEIT Live"><img src="../assets/images/Live-01.png" width="415" height="852" alt="FACEIT Live" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: FACEIT Forums"><img src="../assets/images/Forum-03.png" width="415" height="852" alt="FACEIT Forums" loading="lazy" decoding="async"></button></div></figure>
+<a class="fl" href="faceit-community.html"><div><span>Deep dive, UX Research</span><b>FACEIT Community Experiences</b><span>4x target, 800k Monthly Active Users</span></div><span class="go">View Case Study</span></a>
+</section>
+<section class="sc">
+<div class="hl"><h2>Other contributions</h2></div>
+<div class="tx"><ul><li>Lead contributor &amp; regular maintenance to the FUSE design system with some components exceeding 60,000+ instances</li><li>Redesigned the Play experience, moving towards a lobby-first, play-focused user journey</li><li>Worked with advertising teams to update site, enabling video ads platform-wide, resulting in significant increases in per-user monetary value &amp; overall revenue</li><li>Conducted extensive user testing focused on checkout improvements, significantly increasing conversion rate</li><li>Redesigned the FACEIT Premium upgrade page to increase conversion</li></ul></div>
+</section>
+<a class="nx" href="faceit-community.html"><span>Next Project: Product Design, UX Research, Gaming</span><span class="nx-t">FACEIT Community Experiences</span><p>Community has always been at the heart of an enjoyable gaming experience. A four-month deep dive into reimagining how 800k+ monthly players experienced community on one of the world's largest esports platforms.</p><img src="../assets/images/project/faceit-community.jpg" width="2000" height="1125" alt="" loading="lazy"></a>
 </main>
-
-<footer>
-  <span class="footer-copy">© 2026 Robert Stuart — Vancouver, BC</span>
-  <ul class="footer-links">
-    <li><a href="../index.html#work">Work</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-  </ul>
-</footer>
-
-<div class="lb-overlay" id="lbOverlay">
-  <button class="lb-close" id="lbClose" aria-label="Close">
-    <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-  </button>
-  <div class="lb-img-wrap">
-    <img id="lbImg" src="" alt="">
-  </div>
-</div>
-
-<script src="../shared.js"></script>
-<script>
-(function() {
-  var overlay = document.getElementById('lbOverlay');
-  var lbImg = document.getElementById('lbImg');
-  function open(src, alt) { lbImg.src = src; lbImg.alt = alt; overlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
-  function close() { overlay.classList.remove('open'); document.body.style.overflow = ''; lbImg.src = ''; }
-  document.querySelectorAll('.lb-img').forEach(function(img) {
-    img.addEventListener('click', function() { open(this.src, this.alt); });
-  });
-  document.getElementById('lbClose').addEventListener('click', close);
-  overlay.addEventListener('click', function(e) { if (e.target === overlay) close(); });
-  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close(); });
-})();
-</script>
+<footer><span>© 2026 Robert Stuart — Vancouver, BC</span><ul><li><a href="../index.html">Work</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul></footer>
+<script src="project.js"></script>
 </body>
 </html>

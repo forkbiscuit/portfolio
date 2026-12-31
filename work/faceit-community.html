@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQJT8TCD4V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -13,302 +13,68 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FACEIT Community Experiences — Robert Stuart</title>
-<link rel="stylesheet" href="../style.css">
-<style>
-.eyebrow{font-family:'Jost',sans-serif;font-size:13px;color:var(--accent-2);letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:14px}
-.eyebrow::before{content:'';display:block;width:24px;height:1px;background:var(--accent-2)}
-.hero-desc{font-size:18px;color:var(--ink-2);max-width:560px;line-height:1.8;border-left:1px solid var(--rule);padding-left:20px}
-.meta-bar{display:flex;gap:40px;flex-wrap:wrap;padding:32px 40px;border-bottom:1px solid var(--rule);background:var(--bg-2)}
-.meta-item{display:flex;flex-direction:column;gap:6px}
-.meta-label{font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
-.meta-val{font-size:15px;color:var(--ink)}
-.section{padding:80px 40px;border-bottom:1px solid var(--rule);max-width:1800px;margin:0 auto}
-.grid{display:grid;grid-template-columns:2fr 1fr;gap:80px;align-items:start}
-.sidebar{position:sticky;top:80px}
-.phase{display:inline-block;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);border:1px solid var(--accent-2);padding:4px 10px;margin-top:56px;margin-bottom:8px}
-.reveal:first-child .phase,.section:first-of-type .phase:first-child{margin-top:0}
-.phase+h2{margin-top:6px}
-h2{font-family:'Unbounded',sans-serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;letter-spacing:-.02em;color:var(--ink);margin:48px 0 16px}
-h2:first-of-type{margin-top:0}
-h3{font-family:'Jost',sans-serif;font-size:18px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);margin:32px 0 12px}
-p{font-size:16px;color:var(--ink-2);line-height:1.85;margin-bottom:16px}
-p strong{color:var(--ink);font-weight:500}
-ul{list-style:none;}
-ul li{font-size:16px;color:var(--ink-2);line-height:1.75;padding:10px 0;border-bottom:1px solid var(--rule);display:flex;gap:12px}
-ul li::before{content:'—';color:var(--accent-2);flex-shrink:0}
-ul li strong{color:var(--ink);font-weight:500}
-ul.def-list li{display:flex;gap:24px;align-items:baseline}
-ul.def-list li::before{display:none}
-ul.def-list li strong{flex:0 0 auto;min-width:200px;font-weight:500;color:var(--ink)}
-ul.def-list li span{color:var(--ink-2)}
-.nav-links li{padding:0;border-bottom:none}
-.nav-links li::before{content:none}
-.footer-links li::before{display:none}
-.footer-links li{border:none;padding:0}
-.mobile-menu ul li{padding:0;border-bottom:none}
-.mobile-menu ul li::before{content:none}
-.pull{border-left:2px solid var(--accent-2);padding:20px 24px;margin:32px 0;background:var(--bg-2)}
-.pull p{font-family:'Unbounded',sans-serif;font-size:clamp(14px,1.8vw,20px);font-weight:300;color:var(--ink);line-height:1.4;letter-spacing:-.02em;margin:0}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:24px 0}
-.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;margin:24px 0}
-.g2 img,.g3 img{width:100%;display:block;border:1px solid var(--rule);opacity:.85;transition:opacity .2s}
-.g2 img:hover,.g3 img:hover{opacity:1}
-.img-full{width:100%;display:block;border:1px solid var(--rule);margin:24px 0;opacity:.85;transition:opacity .2s}
-.img-full:hover{opacity:1}
-.caption{font-family:'Jost',sans-serif;font-size:12px;color:var(--ink-3);letter-spacing:.04em;margin-top:-16px;margin-bottom:24px}
-.divider{height:1px;background:var(--rule);margin:48px 0}
-.stat{border:1px solid var(--rule);background:var(--bg-2);padding:24px;margin-bottom:12px}
-.stat-n{font-family:'Unbounded',sans-serif;font-size:44px;font-weight:300;color:var(--accent);letter-spacing:-.03em;line-height:1;margin-bottom:8px}
-.stat-l{font-family:'Jost',sans-serif;font-size:13px;color:var(--ink-2);letter-spacing:.06em}
-.case-nav{display:flex;justify-content:space-between;align-items:center;padding:32px 40px}
-.case-nav a{font-family:'Jost',sans-serif;font-size:12px;color:var(--ink-3);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:color .2s}
-.case-nav a:hover{color:var(--accent)}
-@media(max-width:768px){
-  .section{padding:56px 20px}
-  .meta-bar{padding:24px 20px;gap:24px}
-  .grid{grid-template-columns:1fr;gap:40px}
-  .g2,.g3{grid-template-columns:1fr}
-  .sidebar{position:static}
-}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600&family=Fraunces:opsz,wght,SOFT@144,600,100&display=swap">
+<link rel="stylesheet" href="project.css">
 </head>
-<body>
-
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-
-<nav aria-label="Main navigation">
-  <a href="../index.html" class="nav-logo">
-    <img src="../assets/images/R-Logo-inverted.png" alt="Robert Stuart">
-  </a>
-  <ul class="nav-links">
-    <li><a href="../index.html#work" class="active">Work</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-    <li><span class="nav-avail"><span class="avail-dot"></span>Available</span></li>
-  </ul>
-  <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <ul>
-    <li><a href="../index.html#work">Work</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-  </ul>
-  <div class="mobile-menu-avail"><span class="avail-dot"></span>Available</div>
-</div>
-
-<main id="main-content" class="page-wrap">
-
-  <div class="page-hero reveal">
-    <div class="eyebrow">Product Design · UX Research · Gaming</div>
-    <h1>FACEIT Community Experiences</h1>
-    <p class="hero-desc">A deep dive into reimagining how 800k+ monthly players experienced community on one of the world's largest esports platforms.</p>
-  </div>
-
-  <div class="meta-bar">
-    <div class="meta-item"><span class="meta-label">Role</span><span class="meta-val">Product Designer, UX/UI</span></div>
-    <div class="meta-item"><span class="meta-label">Team</span><span class="meta-val">PM + Myself</span></div>
-    <div class="meta-item"><span class="meta-label">Timeline</span><span class="meta-val">Feb – Jun 2022</span></div>
-    <div class="meta-item"><span class="meta-label">Scope</span><span class="meta-val">Research, Information Architecture, Prototype</span></div>
-    <div class="meta-item"><span class="meta-label">Tools</span><span class="meta-val">Figma, FUSE Design System</span></div>
-  </div>
-
-  <div class="section">
-    <div class="grid">
-      <div>
-
-        <div class="reveal">
-          <span class="phase">Context</span>
-          <h2>The problem</h2>
-          <p>Moving to the Community team in February 2022, I was tasked with changing how players experienced community on FACEIT. The target was ambitious: <strong>4X the number of matches played within communities</strong> — taking Monthly Active Players from 100k to 400k, split 300k Counter-Strike and 100k non-CS.</p>
-          <p>At the time, communities were split into Hubs and Clans — two separate entities operating just differently enough to confuse new players entirely. To map the chaos, I created an illustrated guide for the wider design and PM team before we touched anything.</p>
-          <div class="pull"><p>"What the f€k is a hub?"</p></div>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="reveal">
-          <span class="phase">Research</span>
-          <h2>Understanding the space</h2>
-          <p>Community touches almost every aspect of FACEIT — we couldn't wade in without thinking about UX implications at a larger scale than just changing one section. The research phase included user interviews, story mapping, internal and external user tests, requirement gathering from senior management, and conversations with stakeholders who'd been part of the original hubs and clans.</p>
-          <img src="https://images.squarespace-cdn.com/content/v1/629c712786824f17a12797c1/1656092687647-GX3QYT7C8ACI14H7FIHU/Screenshot+2022-06-24+at+18.20.51.png" alt="Interview notes" class="img-full">
-          <p class="caption">Interviews with six community organisers of varying scale and use-case</p>
-          <div class="g2">
-            <img src="../assets/images/Organiser-interview02.png" alt="Interview 1">
-            <img src="../assets/images/Organiser-interview01.png" alt="Interview 2">
-          </div>
-          <div class="g2">
-            <img src="../assets/images/Organiser-interview04.png" alt="Interview 3">
-            <img src="../assets/images/Organiser-interview03.png" alt="Interview 4">
-          </div>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="reveal">
-          <span class="phase">North Star</span>
-          <h2>Centralisation</h2>
-          <p>Out of the interviews a clear north star emerged — one unified community model instead of two confusing ones. From that, we defined six pillars the solution needed to deliver:</p>
-          <ul class="def-list">
-            <li><strong>Discovery and joining</strong><span>existing communities had an <strong>85% bounce rate</strong> driven by skill gating, region locks, and paid entry. Players needed to find and join communities with zero friction.</span></li>
-            <li><strong>Communication</strong><span>feed-style posts, live chat, and async forums to match different conversation styles and paces.</span></li>
-            <li><strong>Play</strong><span>lobby joining, remote queue, and cross-game support from CS to Clash Royale.</span></li>
-            <li><strong>Monetisation</strong><span>prize pools, ladders, and admin tools all cost money. We needed to make running a community sustainable.</span></li>
-            <li><strong>Leagues and leaderboards</strong><span>organisers were clear: leaderboards are the single biggest motivator for a playerbase. Non-negotiable.</span></li>
-            <li><strong>Stats</strong><span>FACEIT players are statistic fiends. Modular, per-game, as deep as the user wants to go.</span></li>
-          </ul>
-          <p>We pitched the centralisation concept to organisers in our network. The response was unanimous — they wanted in as soon as an MVP shipped.</p>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="reveal">
-          <span class="phase">IA and Wireframes</span>
-          <h2>Story mapping and structure</h2>
-          <p>Story mapping grounded the earliest wireframes in real user behaviour — themes, activities, and individual stories built from the organiser interviews. The solution had to be <strong>mobile-first</strong>: community is always-on, so a friend DMing you to play CS while you're on the sofa is exactly the entry point we were designing for. A three-panel layout gave us flexibility across screen sizes with clear navigation, main content, and a contextual third panel.</p>
-
-          <img src="../assets/images/Option A.png" alt="IA" class="img-full">
-          <p class="caption">Information hierarchy for the community MVP</p>
-          <div class="g2">
-            <img src="../assets/images/S-Wire-Desktop01.png" alt="Mobile wireframes">
-            <img src="../assets/images/S-Wire-Desktop02.png" alt="Desktop wireframes">
-          </div>
-
-          <h3>Dashboard</h3>
-          <div class="g3">
-            <img src="../assets/images/S-Wire-prototype-12.png" alt="Wire dashboard 1">
-            <img src="../assets/images/S-Wire-prototype-18.png" alt="Wire dashboard 2">
-            <img src="../assets/images/S-Wire-prototype-17.png" alt="Wire dashboard 3">
-          </div>
-          <div class="g3">
-            <img src="../assets/images/S-Wire-prototype-15.png" alt="Wire dashboard 4">
-            <img src="../assets/images/S-Wire-prototype-13.png" alt="Wire dashboard 5">
-            <img src="../assets/images/S-Wire-prototype-14.png" alt="Wire dashboard 6">
-          </div>
-
-          <h3>Chat and leaderboards</h3>
-          <div class="g3">
-            <img src="../assets/images/S-Wire-prototype-11.png" alt="Wire chat 1">
-            <img src="../assets/images/S-Wire-prototype-03.png" alt="Wire chat 2">
-            <img src="../assets/images/S-Wire-prototype-04.png" alt="Wire chat 3">
-          </div>
-          <div class="g3">
-            <img src="../assets/images/S-Wire-prototype-10.png" alt="Wire LB 1">
-            <img src="../assets/images/S-Wire-prototype-06.png" alt="Wire LB 2">
-            <img src="../assets/images/S-Wire-prototype-05.png" alt="Wire LB 3">
-          </div>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="reveal">
-          <span class="phase">Hi-fi Design</span>
-          <h2>Going hi-fi</h2>
-          <p>After stakeholder sign-off we moved to high-fidelity using FUSE — FACEIT's internal design system. The most significant structural shift was simplifying the left-hand sidebar: moving navigation to a global bottom bar freed the left rail for switching between communities, mirroring patterns players already knew from the FACEIT native app and indirect competitors. Those components are live in production today as the FUSE Panel component.</p>
-          <p>One deliberate design decision: I reframed Events beyond tournaments. Communities aren't built on competition alone — they're built on people coming together and having fun. Introducing <strong>Social Gaming events</strong> let organisers create low-pressure sessions away from ELO anxiety.</p>
-
-          <h3>Before — existing hub &amp; clan UI</h3>
-          <div class="g3">
-            <img src="../assets/images/X - 23.png" alt="Existing FACEIT hub experience 1">
-            <img src="../assets/images/X - 24.png" alt="Existing FACEIT hub experience 2">
-            <img src="../assets/images/X - 30.png" alt="Existing FACEIT clan experience 1">
-          </div>
-          <div class="g2">
-            <img src="../assets/images/X - 31.png" alt="Existing FACEIT clan experience 2">
-            <img src="../assets/images/X - 32.png" alt="Existing FACEIT clan experience 3">
-          </div>
-
-          <h3>Dashboard — Feed, Live and Events</h3>
-          <div class="g3">
-            <img src="../assets/images/Feed-02.png" alt="Feed">
-            <img src="../assets/images/Live-01.png" alt="Live">
-            <img src="../assets/images/Calendar-01.png" alt="Calendar">
-          </div>
-          <div class="g3">
-            <img src="../assets/images/Feed-01.png" alt="Feed 2">
-            <img src="../assets/images/Live-03.png" alt="Live 3">
-            <img src="../assets/images/Calendar-03.png" alt="Calendar 3">
-          </div>
-          <div class="g3">
-            <img src="../assets/images/Feed-03.png" alt="Feed 3">
-            <img src="../assets/images/Live-04.png" alt="Live 4">
-            <img src="../assets/images/Calendar-11.png" alt="Calendar 11">
-          </div>
-
-          <h3>Chat and Forums</h3>
-          <p>After stakeholder discussions we added a forum alongside traditional instant messaging — slower, in-depth discussion for support issues and game guides sitting alongside live chat.</p>
-          <div class="g3">
-            <img src="../assets/images/Chat-01.png" alt="Chat 1">
-            <img src="../assets/images/Forum-01.png" alt="Forum 1">
-            <img src="../assets/images/Chat-03.png" alt="Chat 3">
-          </div>
-          <div class="g3">
-            <img src="../assets/images/Forum-02.png" alt="Forum 2">
-            <img src="../assets/images/Chat-05.png" alt="Chat 5">
-            <img src="../assets/images/Forum-03.png" alt="Forum 3">
-          </div>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="reveal">
-          <span class="phase">Outcome</span>
-          <h2>What this work unlocked</h2>
-          <p>Four months of research-led design produced something that went beyond the brief. The three-panel layout became the <strong>Panel</strong> component in FUSE — now live in production across FACEIT's platform. The centralisation concept earned genuine organiser buy-in before a single line of code was written. And the 85% bounce rate problem had a clear, validated path to resolution.</p>
-          <p>But the bigger outcome was less visible. When a senior designer on FACEIT's core Play XP team left unexpectedly, leadership didn't look outside. They looked at who had demonstrated the right combination of skills: deep platform knowledge, the ability to move fast on ambiguous problems, and the track record of bringing rigour to complex UX challenges.</p>
-          <div class="pull"><p>The community project didn't ship in full — but it opened the door to the work that did.</p></div>
-          <p>As I had demonstrated these skills, I was chosen to step up to drive Play XP — one of FACEIT's most business-critical teams.</p>
-        </div>
-
-      </div>
-
-      <div class="sidebar">
-        <div class="stat reveal">
-          <div class="stat-n">4x</div>
-          <div class="stat-l">Target increase in community matches played</div>
-        </div>
-        <div class="stat reveal">
-          <div class="stat-n">800k</div>
-          <div class="stat-l">Monthly active players on FACEIT at time of project</div>
-        </div>
-        <div class="stat reveal">
-          <div class="stat-n">6</div>
-          <div class="stat-l">Community organisers interviewed across 4 months</div>
-        </div>
-        <div style="border:1px solid var(--rule);padding:20px;margin-top:12px;" class="reveal">
-          <p style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px;">Ships in production</p>
-          <p style="font-size:18px;color:var(--ink-2);line-height:1.7;">The three-panel layout from this project became the FUSE Panel component — now live across FACEIT's platform.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <a class="next-project" href="telegraph.html">
-    <span class="next-project-label">Next Project</span>
-    <div class="next-project-eyebrow">Product Design · Media</div>
-    <h2 class="next-project-title">The Telegraph — App redesign &amp; Fantasy Fund</h2>
-    <p class="next-project-desc">Re-framing how you learn what's happening in the world around you. Led the flagship app redesign and a gamified fund manager that overshot its player target by 45%.</p>
-    <div class="next-project-cta">
-      View project
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </div>
-  </a>
-
+<body class="p-faceit-community" style="--bg:#123f35;--ink:#d5f0e2;--deep:#123f35;--pn:#1f6354;--nbg:#b9d3ff;--nink:#0a1a3f">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<main id="main-content">
+<header class="hero">
+<div class="hd"><a class="lg" href="../index.html" aria-label="Robert Stuart, home"><svg viewBox="0 0 1000 1041" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M35 1040C16 1037 6 1025 2 1002C-0 987 1 964 6 922C8 905 9 890 10 877C10 872 10 867 10 864C10 862 11 854 11 846C11 839 12 827 12 821C12 815 13 803 13 795C13 786 14 769 14 757C18 657 20 411 18 382C17 366 15 351 11 334C8 322 8 320 5 309C1 297 1 296 1 286C1 267 6 247 18 223C32 195 48 176 67 166C76 162 81 157 90 143C99 131 100 128 104 119C111 104 111 105 126 92C143 78 160 67 180 56C209 39 243 25 274 16C278 15 282 14 283 14C286 12 300 9 310 7C335 2 358 0 384 0C442 0 493 14 537 41C543 45 557 53 563 56C598 75 618 90 628 105C630 108 641 128 641 129C641 129 642 131 643 133C652 152 661 184 664 204C672 259 664 309 637 362C611 416 573 462 504 522C498 527 491 533 489 536C461 560 454 587 468 608C478 621 498 632 525 638C536 640 545 642 558 644C561 645 566 645 567 646C569 646 575 647 582 648C591 649 597 650 610 652C613 653 629 656 632 657C634 657 637 658 640 659C652 662 670 668 678 671C690 675 692 676 695 678C697 678 698 679 698 679C700 679 717 688 720 690C732 700 743 714 744 724C745 731 732 754 720 764C713 770 708 772 697 774C674 778 654 780 619 780C588 780 567 779 548 775C537 773 534 773 526 771C522 771 517 770 516 769C504 767 499 766 490 765C482 763 478 762 469 759C458 756 443 750 438 748C406 734 387 721 369 702C357 690 347 676 341 663C340 661 339 659 338 658C333 647 329 633 327 618C323 595 326 570 336 552C342 540 366 509 398 471C419 446 432 430 444 413C446 411 452 404 456 398C461 392 466 386 467 384C497 345 513 320 523 298C524 295 525 292 526 291C531 280 536 263 538 248C540 238 540 220 538 211C530 172 500 145 448 131C447 131 445 130 444 130C439 128 436 128 428 126C423 125 418 124 416 124C396 121 394 121 372 121C349 121 343 121 324 125C318 126 307 129 305 130C270 140 248 151 218 171C201 182 184 195 166 211C155 221 150 227 146 240C139 262 138 272 137 354C137 375 136 409 136 430C135 502 135 556 134 644C133 731 134 748 135 917C135 944 135 951 133 964C128 1000 110 1021 72 1035C59 1039 43 1041 35 1040ZM312 348C309 347 302 346 300 345C267 333 256 309 263 263C266 244 279 230 300 222C343 205 392 228 399 269C400 278 399 292 397 299C391 317 369 335 345 343C339 345 337 345 332 347C327 348 317 348 312 348ZM925 295C925 295 922 294 919 294C898 293 881 286 868 274C850 255 847 225 860 198C873 172 900 164 955 172C987 177 1006 208 998 246C993 270 974 288 946 293C940 294 926 295 925 295Z"/></svg><span><b>Robert Stuart</b>Product designer<i style="font-style:normal">, Vancouver</i></span></a><nav aria-label="Main"><a href="../index.html">Work</a><a href="../about.html">About</a></nav></div>
+<h1>FACEIT Community Experiences</h1>
+<p class="ds">A deep dive into reimagining how 800k+ monthly players experienced community on one of the world's largest esports platforms.</p>
+</header>
+<div class="hi"><img src="../assets/images/project/faceit-community.jpg" width="2000" height="1125" alt="" fetchpriority="high"></div>
+<dl class="fx"><div><dt>Role</dt><dd>Product Designer, UX/UI</dd></div><div><dt>Team</dt><dd>PM + Myself</dd></div><div><dt>Timeline</dt><dd>Feb – Jun 2022</dd></div><div><dt>Scope</dt><dd>Research, Information Architecture, Prototype</dd></div><div><dt>Tools</dt><dd>Figma, FUSE Design System</dd></div><div><dt>Field</dt><dd>Product Design, UX Research, Gaming</dd></div></dl>
+<div class="st"><div><b>4x</b><span>Target increase in community matches played</span></div><div><b>800k</b><span>Monthly active players on FACEIT at time of project</span></div><div><b>6</b><span>Community organisers interviewed across 4 months</span></div></div>
+<dl class="sl"><div><dt>Ships in production</dt><dd>The three-panel layout from this project became the FUSE Panel component — now live across FACEIT's platform.</dd></div></dl>
+<section class="sc">
+<div class="hl"><h2>The problem</h2><p>Context</p></div>
+<div class="tx"><p>Moving to the Community team in February 2022, I was tasked with changing how players experienced community on FACEIT. The target was ambitious: <strong>4X the number of matches played within communities</strong> — taking Monthly Active Players from 100k to 400k, split 300k Counter-Strike and 100k non-CS.</p><p>At the time, communities were split into Hubs and Clans — two separate entities operating just differently enough to confuse new players entirely. To map the chaos, I created an illustrated guide for the wider design and PM team before we touched anything.</p></div>
+<div class="pull"><p>"What the f€k is a hub?"</p></div>
+</section>
+<section class="sc">
+<div class="hl"><h2>Understanding the space</h2><p>Research</p></div>
+<div class="tx"><p>Community touches almost every aspect of FACEIT — we couldn't wade in without thinking about UX implications at a larger scale than just changing one section. The research phase included user interviews, story mapping, internal and external user tests, requirement gathering from senior management, and conversations with stakeholders who'd been part of the original hubs and clans.</p></div>
+<figure class="one"><button type="button" class="zm" aria-label="Enlarge: Interview notes"><img src="https://images.squarespace-cdn.com/content/v1/629c712786824f17a12797c1/1656092687647-GX3QYT7C8ACI14H7FIHU/Screenshot+2022-06-24+at+18.20.51.png" width="1000" height="700" alt="Interview notes" loading="lazy" decoding="async"></button><figcaption>Interviews with six community organisers of varying scale and use-case</figcaption></figure>
+<figure><div class="gr" style="--n:2"><button type="button" class="zm" aria-label="Enlarge: Interview 1"><img src="../assets/images/Organiser-interview02.png" width="2832" height="1569" alt="Interview 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Interview 2"><img src="../assets/images/Organiser-interview01.png" width="2832" height="1569" alt="Interview 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Interview 3"><img src="../assets/images/Organiser-interview04.png" width="2832" height="1569" alt="Interview 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Interview 4"><img src="../assets/images/Organiser-interview03.png" width="2832" height="1569" alt="Interview 4" loading="lazy" decoding="async"></button></div></figure>
+</section>
+<section class="sc">
+<div class="hl"><h2>Centralisation</h2><p>North Star</p></div>
+<div class="tx"><p>Out of the interviews a clear north star emerged — one unified community model instead of two confusing ones. From that, we defined six pillars the solution needed to deliver:</p><ul class=df><li><strong>Discovery and joining</strong><span>existing communities had an <strong>85% bounce rate</strong> driven by skill gating, region locks, and paid entry. Players needed to find and join communities with zero friction.</span></li><li><strong>Communication</strong><span>feed-style posts, live chat, and async forums to match different conversation styles and paces.</span></li><li><strong>Play</strong><span>lobby joining, remote queue, and cross-game support from CS to Clash Royale.</span></li><li><strong>Monetisation</strong><span>prize pools, ladders, and admin tools all cost money. We needed to make running a community sustainable.</span></li><li><strong>Leagues and leaderboards</strong><span>organisers were clear: leaderboards are the single biggest motivator for a playerbase. Non-negotiable.</span></li><li><strong>Stats</strong><span>FACEIT players are statistic fiends. Modular, per-game, as deep as the user wants to go.</span></li></ul><p>We pitched the centralisation concept to organisers in our network. The response was unanimous — they wanted in as soon as an MVP shipped.</p></div>
+</section>
+<section class="sc">
+<div class="hl"><h2>Story mapping and structure</h2><p>IA and Wireframes</p></div>
+<div class="tx"><p>Story mapping grounded the earliest wireframes in real user behaviour — themes, activities, and individual stories built from the organiser interviews. The solution had to be <strong>mobile-first</strong>: community is always-on, so a friend DMing you to play CS while you're on the sofa is exactly the entry point we were designing for. A three-panel layout gave us flexibility across screen sizes with clear navigation, main content, and a contextual third panel.</p></div>
+<figure class="one"><button type="button" class="zm" aria-label="Enlarge: IA"><img src="../assets/images/Option A.png" width="4424" height="602" alt="IA" loading="lazy" decoding="async"></button><figcaption>Information hierarchy for the community MVP</figcaption></figure>
+<figure><div class="gr" style="--n:2"><button type="button" class="zm" aria-label="Enlarge: Mobile wireframes"><img src="../assets/images/S-Wire-Desktop01.png" width="1644" height="1048" alt="Mobile wireframes" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Desktop wireframes"><img src="../assets/images/S-Wire-Desktop02.png" width="1644" height="1048" alt="Desktop wireframes" loading="lazy" decoding="async"></button></div></figure>
+<div class="hl"><h3>Dashboard</h3></div>
+<figure><div class="pn phs many" style="--n:3"><button type="button" class="zm" aria-label="Enlarge: Wire dashboard 1"><img src="../assets/images/S-Wire-prototype-12.png" width="399" height="836" alt="Wire dashboard 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire dashboard 2"><img src="../assets/images/S-Wire-prototype-18.png" width="399" height="836" alt="Wire dashboard 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire dashboard 3"><img src="../assets/images/S-Wire-prototype-17.png" width="399" height="836" alt="Wire dashboard 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire dashboard 4"><img src="../assets/images/S-Wire-prototype-15.png" width="399" height="836" alt="Wire dashboard 4" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire dashboard 5"><img src="../assets/images/S-Wire-prototype-13.png" width="399" height="836" alt="Wire dashboard 5" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire dashboard 6"><img src="../assets/images/S-Wire-prototype-14.png" width="399" height="836" alt="Wire dashboard 6" loading="lazy" decoding="async"></button></div></figure>
+<div class="hl"><h3>Chat and leaderboards</h3></div>
+<figure><div class="pn phs many" style="--n:3"><button type="button" class="zm" aria-label="Enlarge: Wire chat 1"><img src="../assets/images/S-Wire-prototype-11.png" width="399" height="836" alt="Wire chat 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire chat 2"><img src="../assets/images/S-Wire-prototype-03.png" width="399" height="836" alt="Wire chat 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire chat 3"><img src="../assets/images/S-Wire-prototype-04.png" width="399" height="836" alt="Wire chat 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire LB 1"><img src="../assets/images/S-Wire-prototype-10.png" width="399" height="836" alt="Wire LB 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire LB 2"><img src="../assets/images/S-Wire-prototype-06.png" width="399" height="836" alt="Wire LB 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Wire LB 3"><img src="../assets/images/S-Wire-prototype-05.png" width="399" height="836" alt="Wire LB 3" loading="lazy" decoding="async"></button></div></figure>
+</section>
+<section class="sc">
+<div class="hl"><h2>Going hi-fi</h2><p>Hi-fi Design</p></div>
+<div class="tx"><p>After stakeholder sign-off we moved to high-fidelity using FUSE — FACEIT's internal design system. The most significant structural shift was simplifying the left-hand sidebar: moving navigation to a global bottom bar freed the left rail for switching between communities, mirroring patterns players already knew from the FACEIT native app and indirect competitors. Those components are live in production today as the FUSE Panel component.</p><p>One deliberate design decision: I reframed Events beyond tournaments. Communities aren't built on competition alone — they're built on people coming together and having fun. Introducing <strong>Social Gaming events</strong> let organisers create low-pressure sessions away from ELO anxiety.</p></div>
+<div class="hl"><h3>Before — existing hub &amp; clan UI</h3></div>
+<figure><div class="pn phs many" style="--n:5"><button type="button" class="zm" aria-label="Enlarge: Existing FACEIT hub experience 1"><img src="../assets/images/X - 23.png" width="375" height="812" alt="Existing FACEIT hub experience 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Existing FACEIT hub experience 2"><img src="../assets/images/X - 24.png" width="375" height="812" alt="Existing FACEIT hub experience 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Existing FACEIT clan experience 1"><img src="../assets/images/X - 30.png" width="375" height="812" alt="Existing FACEIT clan experience 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Existing FACEIT clan experience 2"><img src="../assets/images/X - 31.png" width="375" height="812" alt="Existing FACEIT clan experience 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Existing FACEIT clan experience 3"><img src="../assets/images/X - 32.png" width="375" height="812" alt="Existing FACEIT clan experience 3" loading="lazy" decoding="async"></button></div></figure>
+<div class="hl"><h3>Dashboard — Feed, Live and Events</h3></div>
+<figure><div class="pn phs many" style="--n:3"><button type="button" class="zm" aria-label="Enlarge: Feed"><img src="../assets/images/Feed-02.png" width="415" height="852" alt="Feed" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Live"><img src="../assets/images/Live-01.png" width="415" height="852" alt="Live" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Calendar"><img src="../assets/images/Calendar-01.png" width="415" height="852" alt="Calendar" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Feed 2"><img src="../assets/images/Feed-01.png" width="415" height="852" alt="Feed 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Live 3"><img src="../assets/images/Live-03.png" width="415" height="852" alt="Live 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Calendar 3"><img src="../assets/images/Calendar-03.png" width="415" height="852" alt="Calendar 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Feed 3"><img src="../assets/images/Feed-03.png" width="415" height="852" alt="Feed 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Live 4"><img src="../assets/images/Live-04.png" width="415" height="852" alt="Live 4" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Calendar 11"><img src="../assets/images/Calendar-11.png" width="415" height="852" alt="Calendar 11" loading="lazy" decoding="async"></button></div></figure>
+<div class="hl"><h3>Chat and Forums</h3></div>
+<div class="tx"><p>After stakeholder discussions we added a forum alongside traditional instant messaging — slower, in-depth discussion for support issues and game guides sitting alongside live chat.</p></div>
+<figure><div class="pn phs many" style="--n:3"><button type="button" class="zm" aria-label="Enlarge: Chat 1"><img src="../assets/images/Chat-01.png" width="415" height="852" alt="Chat 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Forum 1"><img src="../assets/images/Forum-01.png" width="415" height="852" alt="Forum 1" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Chat 3"><img src="../assets/images/Chat-03.png" width="415" height="852" alt="Chat 3" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Forum 2"><img src="../assets/images/Forum-02.png" width="415" height="852" alt="Forum 2" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Chat 5"><img src="../assets/images/Chat-05.png" width="415" height="852" alt="Chat 5" loading="lazy" decoding="async"></button><button type="button" class="zm" aria-label="Enlarge: Forum 3"><img src="../assets/images/Forum-03.png" width="415" height="852" alt="Forum 3" loading="lazy" decoding="async"></button></div></figure>
+</section>
+<section class="sc">
+<div class="hl"><h2>What this work unlocked</h2><p>Outcome</p></div>
+<div class="tx"><p>Four months of research-led design produced something that went beyond the brief. The three-panel layout became the <strong>Panel</strong> component in FUSE — now live in production across FACEIT's platform. The centralisation concept earned genuine organiser buy-in before a single line of code was written. And the 85% bounce rate problem had a clear, validated path to resolution.</p><p>But the bigger outcome was less visible. When a senior designer on FACEIT's core Play XP team left unexpectedly, leadership didn't look outside. They looked at who had demonstrated the right combination of skills: deep platform knowledge, the ability to move fast on ambiguous problems, and the track record of bringing rigour to complex UX challenges.</p></div>
+<div class="pull"><p>The community project didn't ship in full — but it opened the door to the work that did.</p></div>
+<div class="tx"><p>As I had demonstrated these skills, I was chosen to step up to drive Play XP — one of FACEIT's most business-critical teams.</p></div>
+</section>
+<a class="nx" href="telegraph.html"><span>Next Project: Product Design, Media</span><span class="nx-t">The Telegraph — App redesign &amp; Fantasy Fund</span><p>Re-framing how you learn what's happening in the world around you. Led the flagship app redesign and a gamified fund manager that overshot its player target by 45%.</p><img src="../assets/images/project/telegraph.jpg" width="2000" height="1125" alt="" loading="lazy"></a>
 </main>
-
-<footer>
-  <span class="footer-copy">© 2026 Robert Stuart — Vancouver, BC</span>
-  <ul class="footer-links">
-    <li><a href="../index.html#work">Work</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-  </ul>
-</footer>
-
-<script src="../shared.js"></script>
+<footer><span>© 2026 Robert Stuart — Vancouver, BC</span><ul><li><a href="../index.html">Work</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul></footer>
+<script src="project.js"></script>
 </body>
 </html>
