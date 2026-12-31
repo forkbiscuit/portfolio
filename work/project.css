@@ -12,9 +12,9 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
 /* header and hero */
 .hero{background:var(--bg);color:var(--ink);padding:36px var(--pad) 56px}
 .hd{display:flex;justify-content:space-between;align-items:center}
-.lg{display:flex;align-items:center;gap:18px;text-decoration:none;font-size:18px;line-height:28px}
-.lg svg{height:66px;width:auto;flex:none}.lg b{display:block;font:600 27px/32px var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.02em}
-.hd nav{display:flex;gap:8px 28px;font-size:18px}.hd nav a{text-decoration:none;padding:8px 0}.hd nav a:hover{text-decoration:underline}
+.lg{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:15px;line-height:20px}
+.lg svg{height:42px;width:auto;flex:none}.lg b{display:block;font:600 19px/23px var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.02em}
+.hd nav{display:flex;gap:8px 28px;font-size:15px}.hd nav a{text-decoration:none;padding:8px 0}.hd nav a:hover{text-decoration:underline}
 .hero h1{font-size:clamp(42px,6vw,88px);line-height:1.04;max-width:13em;margin-top:clamp(56px,9vh,110px)}
 .hero .ds{font-size:clamp(20px,1.75vw,25px);line-height:1.5;max-width:29em;margin:28px 0 0}
 .hi{padding:0 var(--pad);background:linear-gradient(var(--bg) 60%,#fff 60%)}
